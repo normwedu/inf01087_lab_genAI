@@ -113,7 +113,6 @@ int main(void) {
 (3) - Sim.
 (4) - copiei e colei no CodeBlocks e rodei eles.
 
-### 4. Declaração de IA:
 
 
 
