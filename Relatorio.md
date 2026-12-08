@@ -111,7 +111,7 @@ int main(void) {
 (1) - As variaveis são todas informadas no ínicio do código, como também no segundo código há a utilização do while, e sinto que a segunda opção se encaixa mais na versão que eu faria um código que pedisse esse enunciado.
 (2) - Sim.
 (3) - Sim.
-(4) - Não verifiquei.
+(4) - copiei e colei no CodeBlocks e rodei eles.
 
 ### 4. Declaração de IA:
 
